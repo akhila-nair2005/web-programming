@@ -1,0 +1,61 @@
+<html>
+<head>
+<title>Registration Form</title>
+<style>
+body {
+  background: #f2e6ff;
+}
+form {
+  background: #fff;
+  width: 350px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+}
+h1 { color: purple; }
+label { display: block; margin: 8px 0 4px; text-align: left; }
+input, textarea, select {
+  width: 100%; padding: 6px; margin-bottom: 10px; border-radius: 4px; border: 1px solid #b399d4;
+  box-sizing: border-box;
+}
+fieldset { margin-bottom: 10px; padding: 10px; border-radius: 4px; }
+legend { font-weight: bold; color: purple; }
+.choice-label { display: flex; align-items: center; margin-bottom: 5px; }
+.choice-label input { margin-right: 8px; width: auto; }
+button {
+  background: purple; color: #fff; border: none; padding: 8px 16px;
+  border-radius: 4px; margin: 5px; cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+<form>
+  <h1>Registration Form</h1>
+  <label>Name:</label><input type="text" name="username">
+  <label>Password:</label><input type="password" name="password">
+  <label>Mobile No:</label><input type="number" name="mobile">
+  <label>Address:</label><textarea rows="3" name="address"></textarea>
+  <label>Date of Birth:</label><input type="date" name="dob">
+  <label>Email:</label><input type="text" name="email">
+  <label>Nationality:</label>
+  <select>
+    <option>Indian</option>
+    <option>American</option>
+    <option>Korean</option>
+  </select>
+  <label>Gender:</label>
+  <label class="choice-label"><input type="radio" name="gender" value="male" checked>Male</label>
+  <label class="choice-label"><input type="radio" name="gender" value="female">Female</label>
+  <label class="choice-label"><input type="radio" name="gender" value="other">Other</label>
+  <fieldset>
+    <legend>Languages Known:</legend>
+    <label class="choice-label"><input type="checkbox" name="English">English</label>
+    <label class="choice-label"><input type="checkbox" name="Malayalam">Malayalam</label>
+    <label class="choice-label"><input type="checkbox" name="Hindi">Hindi</label>
+  </fieldset>
+  <button type="submit">Submit</button>
+  <button type="reset">Cancel</button>
+</form>
+</body>
+</html>

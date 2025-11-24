@@ -1,0 +1,35 @@
+body {
+    background: #ede7f6;
+}
+
+form {
+    background: #ffffff;
+    padding: 20px;
+    width: 300px;         /* small form */
+    border-radius: 5px;
+    box-shadow: 0 0 10px #ccc;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #6a1b9a;
+}
+
+input, button {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    background: #8e24aa;
+    color: white;
+    border: none;
+    margin-top: 15px;
+    cursor: pointer;
+}
+

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration Form</title>
+<link rel="stylesheet" type="text/css" href="style2.css">
+  <script>
+    function validate() 
+	{
+      var name = document.getElementById("name").value.trim();
+      var pass = document.getElementById("pass").value;
+      var cpass = document.getElementById("cpass").value;
+      var num = document.getElementById("num").value;
+
+	  if (!isNaN(name))
+	  {
+		alert("Your name must contain alphabets");
+		return false;
+	  }
+      if (pass == "")
+	  {
+        alert("Please enter the password");
+        return false;
+      }
+
+      if (pass.length > 8)
+	  {
+		alert("Password must not exceed 8 characters");
+        return false;
+      }
+
+      
+
+      if (pass != cpass) 
+	  {
+        alert("Password and Confirm Password must be the same");
+        return false;
+      }
+	  
+	  if (num.length != 10)
+	  {
+        alert("Mobile number must contain exactly 10 digits");
+        return false;
+      }
+	  
+	  else {
+		alert("Your registration is completed");
+		return true;
+	  }
+    }
+  </script>
+</head>
+<body>
+<center>
+    <form  onsubmit="return validate()" novalidate>
+    <h1>Registration Form</h1>
+    
+    <label>Name: </label>
+    <input type="text" id="name" pattern="[A-Za-z\s]+" required><br><br>
+    
+    <label>Password: </label>
+    <input type="password" id="pass" required><br><br>
+    
+    <label>Confirm Password: </label>
+    <input type="password" id="cpass" required><br><br>
+    
+    <label>Mobile No: </label>
+    <input type="text" id="num" pattern="[0-9]{10}" required><br><br><br>
+    
+    <button type="submit">Submit</button>
+    <button type="reset">Cancel</button>
+  </form> 
+</body>
+</html>
