@@ -1,0 +1,32 @@
+h1 {
+  color: purple;
+  font-family: serif;
+  text-align: center;
+}
+
+p {
+  text-align: center;
+  color: #9475BF;
+  font-style: oblique;
+}
+
+h3 {
+  font-family: Copperplate, Papyrus, fantasy;
+  color: #3B4A39;
+}
+
+h4 {
+  color: #825991;
+}
+
+ol {
+	font-family: cursive;
+	color: #4C0121;
+}
+
+ul {
+	font-size: 18px;
+	font-family: monospace;
+	color: plum;
+}
+

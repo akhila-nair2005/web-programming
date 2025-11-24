@@ -1,0 +1,16 @@
+<html>
+<body>
+<script>
+let st = "js Welcome to js Programming";
+
+let newstr = st.replace(/js/g, "Javascript");
+console.log("replace with JS → Javascript:", newstr);
+
+let newtext = st.replace(/js/g, (match) => match.toUpperCase());
+console.log("replace with JS uppercase:", newtext);
+
+let t = st.replaceAll("js", "Javascript");
+console.log("replaceAll:", t);
+</script>
+</body>
+</html>
